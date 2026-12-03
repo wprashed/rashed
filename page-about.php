@@ -30,7 +30,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 
 		<!-- SECTION 1: ABOUT MASTHEAD -->
 		<section class="relative px-6 md:px-12 pt-10 pb-12 overflow-hidden bg-surface-container-lowest border-b border-surface-container-high/60">
-			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center max-w-5xl">
+			<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center max-w-5xl mx-auto">
 				
 				<div class="lg:col-span-8 flex flex-col gap-4">
 					<!-- Eyebrow Pill -->

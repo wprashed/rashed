@@ -152,7 +152,7 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 
 		<!-- SECTION 3: RECENT VERIFIED COMMITS & PRS -->
 		<section class="relative px-6 md:px-12 py-12 bg-surface-container-lowest border-b border-surface-container-high/60">
-			<div class="max-w-5xl flex flex-col gap-6">
+			<div class="max-w-5xl mx-auto flex flex-col gap-6">
 				
 				<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
 					<div>
@@ -367,7 +367,7 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 
 		<!-- SECTION 4: COMMUNITY LEADERSHIP & SPEAKING -->
 		<section class="relative px-6 md:px-12 py-12 bg-surface-container-low/30 border-b border-surface-container-high/60">
-			<div class="max-w-5xl flex flex-col gap-8">
+			<div class="max-w-5xl mx-auto flex flex-col gap-8">
 				
 				<div>
 					<span class="font-label-code text-[11px] tracking-wider uppercase text-outline block mb-1">
@@ -646,7 +646,7 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 
 		<!-- SECTION 5: RECOMMENDED TECHNICAL DISPATCHES -->
 		<section class="px-6 md:px-12 py-12 bg-surface-container-lowest border-t border-surface-container-high/60">
-			<div class="max-w-5xl flex flex-col gap-6">
+			<div class="max-w-5xl mx-auto flex flex-col gap-6">
 				<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
 					<div>
 						<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-code text-[11px] uppercase tracking-wider border border-outline-variant/40 mb-2">

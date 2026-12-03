@@ -175,7 +175,7 @@ $wp_badges = array(
 ?>
 
 <section class="relative px-6 md:px-12 py-12 <?php echo esc_attr( $section_bg ); ?> border-b border-surface-container-high/60">
-	<div class="max-w-5xl flex flex-col gap-8">
+	<div class="max-w-5xl mx-auto flex flex-col gap-8">
 		
 		<!-- Header -->
 		<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
