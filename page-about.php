@@ -114,51 +114,47 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 		endif;
 		?>
 
-		<!-- SECTION 2: PHILOSOPHY & BACKGROUND (DEEP CARBON SLATE ARCHITECTURAL PANEL) -->
-		<section class="relative px-6 md:px-12 py-16 bg-[#0a0e17] text-white overflow-hidden border-y border-white/10">
-			<!-- Atmospheric Ambient Glow -->
-			<div class="pointer-events-none absolute -top-32 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl opacity-30"></div>
-			<div class="pointer-events-none absolute -bottom-32 right-1/4 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl opacity-25"></div>
-
+		<!-- SECTION 2: PHILOSOPHY & BACKGROUND (ARCHITECTURAL PANEL) -->
+		<section class="relative px-6 md:px-12 py-16 bg-surface-container-low/30 text-on-surface overflow-hidden border-b border-outline-variant/40">
 			<div class="relative z-10 max-w-5xl mx-auto flex flex-col gap-10">
 				
-				<div class="relative bg-white/[0.04] p-8 sm:p-12 md:p-14 rounded-3xl backdrop-blur-md border border-white/10 shadow-2xl transition-all hover:border-white/20">
+				<div class="relative bg-surface-container-lowest p-8 sm:p-12 md:p-14 rounded-3xl border border-outline-variant/50 shadow-card-soft transition-all hover:border-outline-variant/80">
 					<!-- Architectural Crosshairs -->
-					<span class="absolute top-4 left-4 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute top-4 right-4 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute bottom-4 left-4 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute bottom-4 right-4 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
+					<span class="absolute top-4 left-4 text-outline-variant/60 font-mono text-[11px] select-none pointer-events-none">+</span>
+					<span class="absolute top-4 right-4 text-outline-variant/60 font-mono text-[11px] select-none pointer-events-none">+</span>
+					<span class="absolute bottom-4 left-4 text-outline-variant/60 font-mono text-[11px] select-none pointer-events-none">+</span>
+					<span class="absolute bottom-4 right-4 text-outline-variant/60 font-mono text-[11px] select-none pointer-events-none">+</span>
 
-					<div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-white/10">
+					<div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-outline-variant/40">
 						<div class="flex items-center gap-2.5">
-							<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-							<span class="font-label-code text-[11px] text-white/70 uppercase tracking-widest font-semibold">Engineering Philosophy &amp; Stewardship</span>
+							<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+							<span class="font-label-code text-[11px] text-on-surface-variant uppercase tracking-widest font-semibold">Engineering Philosophy &amp; Stewardship</span>
 						</div>
-						<span class="font-label-code text-[11px] text-emerald-400 font-semibold px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30">
+						<span class="font-label-code text-[11px] text-emerald-700 dark:text-emerald-400 font-semibold px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20">
 							10+ Years Building at Scale
 						</span>
 					</div>
 
-					<h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-white font-normal mb-6 tracking-tight leading-snug">
+					<h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-on-surface font-normal mb-6 tracking-tight leading-snug">
 						Architecting Systems That Scale &amp; Endure
 					</h2>
 
-					<div class="font-body-md text-[15px] sm:text-[16.5px] text-white/80 space-y-5 leading-relaxed font-light">
+					<div class="font-body-md text-[15px] sm:text-[16.5px] text-on-surface-variant space-y-5 leading-relaxed font-light">
 						<p>
-							In a fast-moving industry often distracted by ephemeral trends, my engineering philosophy centers on durability, precision, and measurable user impact. As Tech Support Lead at <strong class="text-white font-semibold">Ollyo &amp; Themeum</strong>, I operate at the intersection of complex codebases, product management, and high-scale user empathy. Guiding technical operations for <strong class="text-white font-semibold">Tutor LMS</strong> (the leading WordPress LMS plugin) alongside custom enterprise platforms, I translate real-world user telemetry and customer feedback into resilient product architectures and seamless experiences.
+							In a fast-moving industry often distracted by ephemeral trends, my engineering philosophy centers on durability, precision, and measurable user impact. As Tech Support Lead at <strong class="text-on-surface font-semibold">Ollyo &amp; Themeum</strong>, I operate at the intersection of complex codebases, product management, and high-scale user empathy. Guiding technical operations for <strong class="text-on-surface font-semibold">Tutor LMS</strong> (the leading WordPress LMS plugin) alongside custom enterprise platforms, I translate real-world user telemetry and customer feedback into resilient product architectures and seamless experiences.
 						</p>
 						<p>
-							Modern engineering demands more than writing code—it requires intelligent automation and data-informed decision-making. I specialize in designing <strong class="text-white font-semibold">AI-driven workflows, agentic automation, and deep data analysis</strong> that eliminate operational bottlenecks and optimize systems at scale. Whether engineering automated security intelligence benchmarks, optimizing database queries for high-concurrency environments, or integrating AI translation frameworks, I treat reliability, backwards compatibility, and sub-second performance as non-negotiable promises.
+							Modern engineering demands more than writing code—it requires intelligent automation and data-informed decision-making. I specialize in designing <strong class="text-on-surface font-semibold">AI-driven workflows, agentic automation, and deep data analysis</strong> that eliminate operational bottlenecks and optimize systems at scale. Whether engineering automated security intelligence benchmarks, optimizing database queries for high-concurrency environments, or integrating AI translation frameworks, I treat reliability, backwards compatibility, and sub-second performance as non-negotiable promises.
 						</p>
 						<p>
-							Contributing upstream to open-source software that powers more than 43% of the internet is a profound responsibility. My active open-source work spans <strong class="text-white font-semibold">WordPress Core</strong> (with credited contributions across releases 6.9, 7.0, and 7.1), the <strong class="text-white font-semibold">WordPress Performance Lab</strong> (advancing Optimization Detective metrics and View Transitions), the official <strong class="text-white font-semibold">WordPress AI Initiative</strong>, <strong class="text-white font-semibold">Gutenberg</strong> UI architecture, and <strong class="text-white font-semibold">WP-CLI</strong> atomic config tools. Beyond code, I actively support the global community through hands-on technical mentoring, contributor workshops, and international conferences like <strong class="text-white font-semibold">WordCamp Nepal 2027</strong>.
+							Contributing upstream to open-source software that powers more than 43% of the internet is a profound responsibility. My active open-source work spans <strong class="text-on-surface font-semibold">WordPress Core</strong> (with credited contributions across releases 6.9, 7.0, and 7.1), the <strong class="text-on-surface font-semibold">WordPress Performance Lab</strong> (advancing Optimization Detective metrics and View Transitions), the official <strong class="text-on-surface font-semibold">WordPress AI Initiative</strong>, <strong class="text-on-surface font-semibold">Gutenberg</strong> UI architecture, and <strong class="text-on-surface font-semibold">WP-CLI</strong> atomic config tools. Beyond code, I actively support the global community through hands-on technical mentoring, contributor workshops, and international conferences like <strong class="text-on-surface font-semibold">WordCamp Nepal 2027</strong>.
 						</p>
 					</div>
 
-					<!-- Integrated High-Contrast Quote Line -->
-					<div class="mt-10 pt-8 border-t border-white/10 flex items-start gap-4 bg-white/[0.02] -mx-4 sm:-mx-6 -mb-4 sm:-mb-6 p-6 sm:p-8 rounded-2xl">
-						<span class="material-symbols-outlined text-primary-300 dark:text-primary-container text-[28px] shrink-0 mt-0.5 opacity-90">format_quote</span>
-						<blockquote class="font-display text-lg sm:text-xl text-white/95 italic leading-relaxed">
+					<!-- Integrated Quote Line -->
+					<div class="mt-10 pt-8 border-t border-outline-variant/40 flex items-start gap-4 bg-surface-container-low/50 -mx-4 sm:-mx-6 -mb-4 sm:-mb-6 p-6 sm:p-8 rounded-2xl">
+						<span class="material-symbols-outlined text-primary text-[28px] shrink-0 mt-0.5 opacity-90">format_quote</span>
+						<blockquote class="font-display text-lg sm:text-xl text-on-surface italic leading-relaxed">
 							&ldquo;<?php echo esc_html( $about_quote ); ?>&rdquo;
 						</blockquote>
 					</div>
@@ -360,7 +356,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 		</section>
 
 		<!-- SECTION 3: TOOLING & TECH STACK (COOL TECHNICAL SLATE CANVAS) -->
-		<section class="relative px-6 md:px-12 py-16 bg-[#f8fafc] dark:bg-[#0c121e] border-b border-surface-container-high/60">
+		<section class="relative px-6 md:px-12 py-16 bg-surface-container-low/30 border-b border-outline-variant/40">
 			<div class="max-w-5xl mx-auto flex flex-col gap-10">
 				
 				<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
@@ -490,7 +486,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 						</div>
 						<div class="flex items-center gap-2">
 							<span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-label-code text-[11px] font-semibold border border-emerald-500/20">
-								11 Official Badges
+								12 Official Badges
 							</span>
 							<span class="text-outline-variant hidden sm:inline">&bull;</span>
 							<span class="font-label-code text-[11px] text-on-surface-variant hidden sm:inline">
@@ -544,6 +540,11 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 								<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1z"></path><path d="M15 9a4 4 0 0 1 0 6"></path></svg>
 								<span>WordCamp Organizer &amp; Speaker</span>
 							</span>
+							<!-- Credits Mentor -->
+							<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0f766e]/40 bg-[#0f766e]/10 text-[#0f766e] dark:text-[#2dd4bf] font-label-code text-[11.5px] font-medium">
+								<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 .9-4.5 4.4 1.1 6.2L12 16.5 6.4 19.5l1.1-6.2L3 8.9 9 8z"></path></svg>
+								<span>Credits Mentor ('26)</span>
+							</span>
 							<!-- Support -->
 							<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#0085ba]/40 bg-[#0085ba]/10 text-[#0085ba] dark:text-[#7dd3fc] font-label-code text-[11.5px] font-medium">
 								<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
@@ -574,32 +575,28 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 			</div>
 		</section>
 
-		<!-- SECTION 4: CURATED PHOTOGRAPHY (CINEMATIC BENTO EXHIBITION) -->
-		<section class="relative px-6 md:px-12 py-20 md:py-24 lg:py-28 bg-[#090d16] text-white border-y border-white/10 overflow-hidden">
-			<!-- Radial Ambience -->
-			<div class="pointer-events-none absolute top-0 left-1/3 w-[600px] h-[600px] bg-indigo-500/10 rounded-full blur-3xl opacity-40"></div>
-			<div class="pointer-events-none absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-amber-500/5 rounded-full blur-3xl opacity-30"></div>
-
+		<!-- SECTION 4: CURATED PHOTOGRAPHY (EDITORIAL EXHIBITION) -->
+		<section class="relative px-6 md:px-12 py-20 md:py-24 bg-surface-container-low/30 text-on-surface border-b border-outline-variant/40 overflow-hidden">
 			<div class="relative z-10 max-w-5xl mx-auto flex flex-col gap-10">
 				
 				<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
 					<div>
-						<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white font-label-code text-[11px] uppercase tracking-wider border border-white/15 mb-2">
-							<span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+						<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-code text-[11px] uppercase tracking-wider border border-outline-variant/40 mb-2">
+							<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
 							<span>Visual Expression &amp; Commons</span>
 						</div>
-						<h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-white font-normal">
+						<h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-on-surface font-normal">
 							Moments Outside the Terminal
 						</h2>
-						<p class="font-body-sm text-[14px] text-white/70 mt-1.5 max-w-xl font-light">
+						<p class="font-body-sm text-[14px] text-on-surface-variant mt-1.5 max-w-xl font-light">
 							Documenting architectural lines, mountain expeditions, and silent light across South Asia.
 						</p>
 					</div>
 					<div class="flex flex-wrap items-center gap-2.5">
-						<span class="px-3.5 py-1 rounded-full bg-white/10 text-white font-label-code text-[11px] border border-white/15">
-							125+ Featured on Pexels
+						<span class="px-3.5 py-1 rounded-full bg-surface-container text-on-surface font-label-code text-[11px] border border-outline-variant/40">
+							200+ WP Photos &bull; 125+ Pexels
 						</span>
-						<span class="px-3.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-label-code text-[11px] border border-emerald-500/30">
+						<span class="px-3.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-label-code text-[11px] border border-emerald-500/20">
 							Free CC0 Open Commons
 						</span>
 					</div>
@@ -705,7 +702,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 				<div class="grid grid-cols-1 md:grid-cols-12 gap-5">
 					
 					<!-- 1. Hero Panorama Frame (8 cols on desktop): Annapurna Mountain Peak -->
-					<a href="<?php echo esc_url( $photo_hero['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight interactive-spotlight-indigo md:col-span-8 group relative bg-white/[0.04] p-3.5 sm:p-4 rounded-3xl border border-white/10 hover:border-white/30 transition-all duration-300 shadow-xl flex flex-col justify-between overflow-hidden" data-tilt data-tilt-max="2">
+					<a href="<?php echo esc_url( $photo_hero['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight interactive-spotlight-indigo md:col-span-8 group relative bg-surface-container-lowest p-3.5 sm:p-4 rounded-3xl border border-outline-variant/40 hover:border-outline-variant/80 transition-all duration-300 shadow-xs flex flex-col justify-between overflow-hidden" data-tilt data-tilt-max="2">
 						<div class="relative aspect-[16/10] sm:aspect-[16/9] w-full overflow-hidden rounded-2xl bg-slate-900 shadow-inner">
 							<picture>
 								<source srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/images/' . $photo_hero['file'] . '.webp' ); ?>" type="image/webp">
@@ -744,7 +741,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 					</a>
 
 					<!-- 2. Hero Portrait Frame (4 cols on desktop): Evening Walk River Path -->
-					<a href="<?php echo esc_url( $photo_portrait['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight md:col-span-4 group relative bg-white/[0.04] p-3.5 sm:p-4 rounded-3xl border border-white/10 hover:border-white/30 transition-all duration-300 shadow-xl flex flex-col justify-between overflow-hidden" data-tilt data-tilt-max="2.5">
+					<a href="<?php echo esc_url( $photo_portrait['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight md:col-span-4 group relative bg-surface-container-lowest p-3.5 sm:p-4 rounded-3xl border border-outline-variant/40 hover:border-outline-variant/80 transition-all duration-300 shadow-xs flex flex-col justify-between overflow-hidden" data-tilt data-tilt-max="2.5">
 						<div class="relative aspect-[4/5] sm:aspect-auto sm:h-full min-h-[320px] w-full overflow-hidden rounded-2xl bg-slate-900 shadow-inner flex flex-col justify-between">
 							<picture>
 								<source srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/images/' . $photo_portrait['file'] . '.webp' ); ?>" type="image/webp">
@@ -783,9 +780,9 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 				<!-- 6 Curated Fine-Art Exhibition Cards (Clean 3-Column Grid) -->
 				<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 					<?php foreach ( $grid_photos as $photo ) : ?>
-						<a href="<?php echo esc_url( $photo['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight group flex flex-col justify-between bg-white/[0.04] p-4 rounded-2xl border border-white/10 hover:border-white/30 hover:-translate-y-1 transition-all duration-300 shadow-lg">
+						<a href="<?php echo esc_url( $photo['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="interactive-spotlight group flex flex-col justify-between bg-surface-container-lowest p-4 rounded-2xl border border-outline-variant/40 hover:border-outline-variant/80 hover:-translate-y-1 transition-all duration-300 shadow-xs">
 							<div>
-								<div class="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-900 mb-3.5 shadow-inner">
+								<div class="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-surface-container mb-3.5 shadow-inner">
 									<picture>
 										<source srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/images/' . $photo['file'] . '.webp' ); ?>" type="image/webp">
 										<img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/' . $photo['file'] . '.jpg' ); ?>" alt="<?php echo esc_attr( $photo['title'] ); ?>" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" width="<?php echo esc_attr( $photo['width'] ); ?>" height="<?php echo esc_attr( $photo['height'] ); ?>" loading="lazy" decoding="async">
@@ -801,37 +798,37 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 								
 								<div class="flex flex-col gap-1 px-1">
 									<div class="flex items-start justify-between gap-2">
-										<h3 class="font-display text-[16px] text-white font-medium group-hover:text-primary-container transition-colors leading-snug">
+										<h3 class="font-display text-[16px] text-on-surface font-medium group-hover:text-primary transition-colors leading-snug">
 											<?php echo esc_html( $photo['title'] ); ?>
 										</h3>
-										<span class="material-symbols-outlined text-[15px] text-white/40 group-hover:text-primary-container group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 pt-0.5">north_east</span>
+										<span class="material-symbols-outlined text-[15px] text-outline group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 pt-0.5">north_east</span>
 									</div>
-									<p class="font-body text-[12.5px] text-white/65 leading-relaxed">
+									<p class="font-body text-[12.5px] text-on-surface-variant leading-relaxed">
 										<?php echo esc_html( $photo['caption'] ); ?>
 									</p>
 								</div>
 							</div>
 
-							<div class="pt-3 mt-3 border-t border-white/10 flex items-center justify-between font-mono text-[11px] text-white/50 px-1">
+							<div class="pt-3 mt-3 border-t border-outline-variant/30 flex items-center justify-between font-mono text-[11px] text-outline px-1">
 								<span>Pexels CC0</span>
-								<span class="text-white/80 group-hover:text-white font-medium">Inspect Shot ↗</span>
+								<span class="text-on-surface-variant group-hover:text-on-surface font-medium">Inspect Shot ↗</span>
 							</div>
 						</a>
 					<?php endforeach; ?>
 				</div>
 
-				<!-- Direct Pexels Highlight Module (Luminous Slate Card) -->
-				<div class="p-7 sm:p-8 rounded-3xl bg-white/[0.04] border border-white/10 shadow-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+				<!-- Direct Pexels Highlight Module -->
+				<div class="p-7 sm:p-8 rounded-3xl bg-surface-container-lowest border border-outline-variant/50 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
 					<div class="flex items-center gap-4">
-						<div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/15 flex items-center justify-center text-primary-300 dark:text-primary-container shrink-0">
+						<div class="w-12 h-12 rounded-2xl bg-surface-container border border-outline-variant/40 flex items-center justify-center text-primary shrink-0">
 							<span class="material-symbols-outlined text-[24px]">photo_camera</span>
 						</div>
 						<div>
-							<h4 class="font-display text-xl text-white font-normal">Explore 125+ Photos on Pexels</h4>
-							<p class="font-body-sm text-[13px] text-white/70">Full-resolution gallery, curated editorial collections, and CC0 open creative commons.</p>
+							<h4 class="font-display text-xl text-on-surface font-normal">Explore 125+ Photos on Pexels</h4>
+							<p class="font-body-sm text-[13px] text-on-surface-variant">Full-resolution gallery, curated editorial collections, and CC0 open creative commons.</p>
 						</div>
 					</div>
-					<a href="<?php echo esc_url( $pexels_url ); ?>" target="_blank" rel="noopener noreferrer" class="btn-magnetic shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-slate-900 hover:bg-white/90 transition-all font-body-sm text-[13.5px] font-semibold shadow-md group">
+					<a href="<?php echo esc_url( $pexels_url ); ?>" target="_blank" rel="noopener noreferrer" class="btn-magnetic shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-on-surface text-surface hover:bg-primary-container hover:text-white transition-all font-body-sm text-[13.5px] font-semibold shadow-sm group">
 						<span>View Pexels Profile</span>
 						<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">north_east</span>
 					</a>
@@ -858,7 +855,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 					<a href="<?php echo esc_url( $contrib_url ); ?>" class="p-8 sm:p-9 rounded-3xl bg-surface-container-lowest border border-outline-variant/50 hover:border-outline-variant/90 transition-all flex flex-col justify-between group shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-4">
-								<span class="font-label-code text-[11px] px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold border border-emerald-500/20">11 BADGES &bull; 3 RELEASES</span>
+								<span class="font-label-code text-[11px] px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold border border-emerald-500/20">12 BADGES &bull; 3 RELEASES</span>
 								<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary-container group-hover:translate-x-1 transition-all">arrow_forward</span>
 							</div>
 							<h3 class="font-display text-2xl sm:text-3xl text-on-surface font-medium group-hover:text-primary-container transition-colors mb-2.5">
@@ -897,90 +894,29 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 			</div>
 		</section>
 
-		<!-- SECTION 5: CALL TO ACTION (MIDNIGHT AURORA DISPATCH CONSOLE) -->
-		<section class="relative px-6 md:px-12 py-20 md:py-28 bg-[#070b14] text-white overflow-hidden border-t border-white/10">
-			<!-- Multi-Spectral Ambient Atmosphere -->
-			<div class="pointer-events-none absolute -top-40 right-1/4 w-[600px] h-[600px] bg-primary/20 rounded-full blur-3xl opacity-40"></div>
-			<div class="pointer-events-none absolute -bottom-40 left-1/4 w-[500px] h-[500px] bg-emerald-500/15 rounded-full blur-3xl opacity-30"></div>
-
-			<!-- Technical Grid Lines Overlay -->
-			<div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#ffffff04_1px,transparent_1px),linear-gradient(to_bottom,#ffffff04_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]"></div>
-
-			<div class="relative z-10 max-w-5xl mx-auto">
-				
-				<div class="interactive-spotlight interactive-spotlight-indigo relative bg-gradient-to-br from-[#0c1424] via-[#090e1a] to-[#04060d] text-white p-8 sm:p-12 md:p-14 lg:p-16 rounded-3xl border border-indigo-500/30 shadow-2xl overflow-hidden group" data-tilt data-tilt-max="2">
-					
-					<!-- Corner Crosshairs -->
-					<span class="absolute top-3 left-3 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute top-3 right-3 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute bottom-3 left-3 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-					<span class="absolute bottom-3 right-3 text-white/30 font-mono text-[11px] select-none pointer-events-none">+</span>
-
-					<div class="relative z-10 flex flex-col gap-8">
-						
-						<!-- Header Telemetry Bar -->
-						<div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-white/10">
-							<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-300 font-mono text-[11px] font-semibold border border-emerald-500/30">
-								<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-								<span>Open for Core Architecture &amp; Advisory</span>
-							</div>
-							<div class="font-mono text-[11px] text-white/60 flex items-center gap-2">
-								<span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-								<span>SLA &lt; 24h &bull; Asia/Dhaka (UTC+6)</span>
-							</div>
-						</div>
-
-						<!-- Core Pitch & Headline -->
-						<div class="max-w-2xl">
-							<h3 class="font-display text-2xl sm:text-3xl md:text-4xl text-white font-normal mb-3.5 leading-snug tracking-tight">
-								Have a mission-critical project or want to collaborate on open source?
-							</h3>
-							<p class="font-body text-[14.5px] text-white/75 leading-relaxed font-light">
-								I am always open to discussing WordPress Core architecture, high-concurrency enterprise engineering, LMS platform ecosystems, and WordCamp keynote presentations. Form data dispatches securely to my inbox and site ledger.
-							</p>
-						</div>
-
-						<!-- High-Impact Action Suite -->
-						<div class="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5">
-							<a href="<?php echo esc_url( $contact_url ); ?>" class="btn-magnetic inline-flex items-center justify-center gap-2.5 px-7 py-3.5 bg-white text-slate-900 rounded-full hover:bg-emerald-400 hover:text-slate-900 font-mono text-[13px] font-bold shadow-lg transition-all group">
-								<span>Start a Conversation</span>
-								<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
-							</a>
-
-							<button type="button" data-copy-email="<?php echo esc_attr( get_theme_mod( 'stitch_contact_email', 'wprashed@icloud.com' ) ); ?>" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-mono text-[12px] border border-white/15 transition-all cursor-pointer backdrop-blur-md group" title="Copy Email">
-								<span class="material-symbols-outlined text-[15px] group-hover:text-emerald-400 transition-colors">content_copy</span>
-								<span>Copy wprashed@icloud.com</span>
-							</button>
-
-							<a href="<?php echo esc_url( $contrib_url ); ?>" class="btn-magnetic inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white/5 hover:bg-white/10 text-white/80 hover:text-white rounded-full font-mono text-[12px] border border-white/10 transition-all">
-								<span>View Contributions</span>
-								<span class="material-symbols-outlined text-[14px]">north_east</span>
-							</a>
-						</div>
-
-						<!-- Verified Ecosystem Channels Footer -->
-						<div class="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] text-white/50">
-							<div class="flex flex-wrap items-center gap-4">
-								<a href="<?php echo esc_url( $wporg_url ); ?>" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-1.5">
-									<span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-									<span>profiles.wordpress.org/wprashed</span>
-								</a>
-								<span class="text-white/20">&bull;</span>
-								<a href="https://github.com/wprashed" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors flex items-center gap-1.5">
-									<span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
-									<span>github.com/wprashed</span>
-								</a>
-							</div>
-							<div class="flex items-center gap-1.5 text-emerald-400 font-medium">
-								<span class="material-symbols-outlined text-[15px]">verified</span>
-								<span>Encrypted Dispatch Ledger</span>
-							</div>
-						</div>
-
-					</div>
-
+		<!-- SECTION 5: CALL TO ACTION (QUIET ARCHITECTURAL CONSOLE) -->
+		<section class="px-6 md:px-12 py-16 md:py-20 bg-surface-container-lowest">
+			<div class="max-w-5xl mx-auto p-8 sm:p-10 md:p-12 rounded-3xl bg-surface-container-low/50 border border-outline-variant/50 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+				<div class="max-w-lg">
+					<span class="font-label-code text-[11px] uppercase tracking-widest text-outline block mb-2">Open for Core Architecture &amp; Advisory</span>
+					<h3 class="font-display text-2xl sm:text-3xl text-on-surface font-normal leading-tight mb-2.5">
+						Have a mission-critical project or want to collaborate on open source?
+					</h3>
+					<p class="font-body-sm text-[14px] text-on-surface-variant leading-relaxed">
+						I am always open to discussing WordPress Core architecture, high-concurrency enterprise engineering, LMS platform ecosystems, and WordCamp keynote presentations.
+					</p>
 				</div>
 
+				<div class="flex flex-wrap items-center gap-3 shrink-0">
+					<a href="<?php echo esc_url( $contact_url ); ?>" class="btn-magnetic inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-on-surface text-surface hover:bg-primary-container hover:text-white font-body-sm text-[13.5px] font-semibold transition-all shadow-sm group">
+						<span>Start a Conversation</span>
+						<span class="material-symbols-outlined text-[16px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+					</a>
+					<button type="button" data-copy-email="<?php echo esc_attr( get_theme_mod( 'stitch_contact_email', 'wprashed@icloud.com' ) ); ?>" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-code text-[12px] border border-outline-variant/50 transition-all cursor-pointer" title="Copy Email">
+						<span class="material-symbols-outlined text-[15px]">content_copy</span>
+						<span>Copy Email</span>
+					</button>
+				</div>
 			</div>
 		</section>
 

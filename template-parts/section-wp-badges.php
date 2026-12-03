@@ -2,7 +2,7 @@
 /**
  * Template Part: WordPress.org Contribution Badges Section
  *
- * Displays the 11 verified WordPress.org community badges earned by Rashed Hossain (@wprashed),
+ * Displays the 12 verified WordPress.org community badges earned by Rashed Hossain (@wprashed),
  * featuring the exact authentic WordPress.org badge icons, colors, and year stamps.
  *
  * @package StitchAnimated
@@ -121,6 +121,18 @@ $wp_badges = array(
 		'icon_svg'    => '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1z"></path><path d="M15 9a4 4 0 0 1 0 6"></path><path d="M18 6a8 8 0 0 1 0 12"></path></svg>',
 	),
 	array(
+		'id'          => 'credits-mentor',
+		'title'       => 'Credits Mentor',
+		'team'        => 'Practice',
+		'year'        => "'26",
+		'color'       => '#0f766e',
+		'border_tw'   => 'border-[#0f766e]/70 dark:border-[#2dd4bf]/70',
+		'text_tw'     => 'text-[#0f766e] dark:text-[#2dd4bf]',
+		'bg_tw'       => 'bg-[#0f766e]/10 dark:bg-[#2dd4bf]/15',
+		'description' => 'Mentoring new contributors and guiding community members in WordPress Credits.',
+		'icon_svg'    => '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6 6 .9-4.5 4.4 1.1 6.2L12 16.5 6.4 19.5l1.1-6.2L3 8.9 9 8z"></path></svg>',
+	),
+	array(
 		'id'          => 'support',
 		'title'       => 'Support Contributor',
 		'team'        => 'Support & Docs',
@@ -176,7 +188,7 @@ $wp_badges = array(
 					WordPress.org Contribution Badges
 				</h2>
 				<p class="font-body-sm text-[13.5px] text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
-					11 official community badges awarded to Rashed Hossain across WordPress Core, AI, Polyglots, Community, Support, and Media.
+					12 official community badges awarded to Rashed Hossain across WordPress Core, AI, Practice, Polyglots, Community, Support, and Media.
 				</p>
 			</div>
 

@@ -196,31 +196,28 @@ $contact_subtext  = get_theme_mod( 'stitch_contact_subtext', 'Send a note below,
 				<!-- Right Column: Direct Reachability & Studio Details -->
 				<div class="lg:col-span-5 flex flex-col gap-6">
 					
-					<!-- Card 1: Fast Email Direct Reachability Card (DEEP CARBON SLATE PLATE) -->
-					<div class="bg-[#0a0e17] text-white p-7 sm:p-8 rounded-3xl border border-white/10 shadow-xl relative overflow-hidden group">
-						<!-- Ambient Glow -->
-						<div class="pointer-events-none absolute -top-20 -right-20 w-48 h-48 bg-primary/25 rounded-full blur-2xl opacity-40"></div>
-
+					<!-- Card 1: Fast Email Direct Reachability Card -->
+					<div class="bg-surface-container-lowest text-on-surface p-7 sm:p-8 rounded-3xl border border-outline-variant/60 shadow-xs relative overflow-hidden group">
 						<div class="relative z-10">
 							<div class="flex items-center justify-between mb-4">
-								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-white/50 font-semibold">Direct Transmission</span>
-								<span class="inline-flex items-center gap-1.5 text-[11px] font-label-code text-emerald-400 font-medium px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30">
-									<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">Direct Transmission</span>
+								<span class="inline-flex items-center gap-1.5 text-[11px] font-label-code text-emerald-700 dark:text-emerald-400 font-medium px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20">
+									<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
 									Replies in &lt; 24h
 								</span>
 							</div>
 							
-							<h3 class="font-display text-2xl text-white font-normal mb-2">Prefer to write directly?</h3>
-							<p class="font-body-sm text-[13.5px] text-white/70 leading-relaxed mb-5 font-light">
+							<h3 class="font-display text-2xl text-on-surface font-normal mb-2">Prefer to write directly?</h3>
+							<p class="font-body-sm text-[13.5px] text-on-surface-variant leading-relaxed mb-5 font-light">
 								For advisory inquiries, open-source collaborations, or speaking invitations, write directly to:
 							</p>
 
-							<div class="p-3.5 bg-white/[0.06] rounded-2xl border border-white/10 flex items-center justify-between gap-3">
+							<div class="p-3.5 bg-surface-container-low/60 rounded-2xl border border-outline-variant/50 flex items-center justify-between gap-3">
 								<div class="flex items-center gap-2.5 min-w-0">
-									<span class="material-symbols-outlined text-primary-300 text-[20px] shrink-0">mail</span>
-									<span class="font-label-code text-[13px] text-white font-medium truncate select-all"><?php echo esc_html( $contact_email ); ?></span>
+									<span class="material-symbols-outlined text-primary text-[20px] shrink-0">mail</span>
+									<span class="font-label-code text-[13px] text-on-surface font-medium truncate select-all"><?php echo esc_html( $contact_email ); ?></span>
 								</div>
-								<button type="button" data-copy-email="<?php echo esc_attr( $contact_email ); ?>" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-white text-slate-900 hover:bg-white/90 transition-colors text-[11.5px] font-label-code cursor-pointer shrink-0 font-semibold shadow-xs" title="Copy Email">
+								<button type="button" data-copy-email="<?php echo esc_attr( $contact_email ); ?>" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-on-surface text-surface hover:bg-primary-container hover:text-white transition-colors text-[11.5px] font-label-code cursor-pointer shrink-0 font-semibold shadow-xs" title="Copy Email">
 									<span class="material-symbols-outlined text-[14px]">content_copy</span>
 									<span>Copy</span>
 								</button>

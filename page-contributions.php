@@ -59,72 +59,68 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 			</div>
 		</section>
 
-		<!-- SECTION 1.5: DEEP CARBON TELEMETRY STRIP (HIGH CONTRAST METRIC STRIP) -->
-		<section class="relative px-6 md:px-12 py-12 bg-[#0a0e17] text-white border-b border-white/10 overflow-hidden">
-			<!-- Subtle glow elements -->
-			<div class="pointer-events-none absolute -top-24 left-1/4 w-80 h-80 bg-primary/20 rounded-full blur-3xl opacity-30"></div>
-			<div class="pointer-events-none absolute -bottom-24 right-1/4 w-80 h-80 bg-emerald-500/15 rounded-full blur-3xl opacity-25"></div>
-
+		<!-- SECTION 1.5: TELEMETRY METRIC STRIP -->
+		<section class="relative px-6 md:px-12 py-12 bg-surface-container-low/30 text-on-surface border-b border-outline-variant/40 overflow-hidden">
 			<div class="relative z-10 max-w-5xl mx-auto">
 				<div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
 					
 					<!-- Metric 1: Websites Powered -->
-					<div class="relative p-6 sm:p-7 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-md flex flex-col justify-between group hover:border-white/20 transition-all">
+					<div class="relative p-6 sm:p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col justify-between group hover:border-outline-variant/80 transition-all shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-3">
-								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-white/50 font-semibold">01 // GLOBAL IMPACT</span>
-								<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">01 // GLOBAL IMPACT</span>
+								<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-white font-medium tracking-tight block">Millions</span>
-							<p class="font-body-sm text-[12.5px] text-white/70 mt-1.5 leading-snug">Websites Powered Globally</p>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">Millions</span>
+							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Websites Powered Globally</p>
 						</div>
-						<div class="pt-3.5 mt-4 border-t border-white/10 font-label-code text-[11px] text-emerald-400 font-medium flex items-center gap-1.5">
+						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-emerald-700 dark:text-emerald-400 font-medium flex items-center gap-1.5">
 							<span>Active Production Scale</span>
 						</div>
 					</div>
 
 					<!-- Metric 2: Plugins Built & Supported -->
-					<div class="relative p-6 sm:p-7 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-md flex flex-col justify-between group hover:border-white/20 transition-all">
+					<div class="relative p-6 sm:p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col justify-between group hover:border-outline-variant/80 transition-all shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-3">
-								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-white/50 font-semibold">02 // PLUGINS</span>
-								<span class="w-2 h-2 rounded-full bg-blue-400"></span>
+								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">02 // PLUGINS</span>
+								<span class="w-2 h-2 rounded-full bg-blue-500"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-white font-medium tracking-tight block">60+</span>
-							<p class="font-body-sm text-[12.5px] text-white/70 mt-1.5 leading-snug">Plugins Built &amp; Supported</p>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">60+</span>
+							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Plugins Built &amp; Supported</p>
 						</div>
-						<div class="pt-3.5 mt-4 border-t border-white/10 font-label-code text-[11px] text-blue-400 font-medium flex items-center gap-1.5">
+						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-primary font-medium flex items-center gap-1.5">
 							<span>WordPress Plugin Directory</span>
 						</div>
 					</div>
 
 					<!-- Metric 3: Core Releases Credited -->
-					<div class="relative p-6 sm:p-7 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-md flex flex-col justify-between group hover:border-white/20 transition-all">
+					<div class="relative p-6 sm:p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col justify-between group hover:border-outline-variant/80 transition-all shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-3">
-								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-white/50 font-semibold">03 // CORE RELEASES</span>
-								<span class="w-2 h-2 rounded-full bg-purple-400"></span>
+								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">03 // CORE RELEASES</span>
+								<span class="w-2 h-2 rounded-full bg-purple-500"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-white font-medium tracking-tight block">3</span>
-							<p class="font-body-sm text-[12.5px] text-white/70 mt-1.5 leading-snug">Core Releases Credited</p>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">3</span>
+							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Core Releases Credited</p>
 						</div>
-						<div class="pt-3.5 mt-4 border-t border-white/10 font-label-code text-[11px] text-purple-400 font-medium flex items-center gap-1.5">
+						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-purple-600 dark:text-purple-400 font-medium flex items-center gap-1.5">
 							<span>WordPress 6.9, 7.0 &amp; 7.1</span>
 						</div>
 					</div>
 
 					<!-- Metric 4: Community Badges -->
-					<div class="relative p-6 sm:p-7 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-md flex flex-col justify-between group hover:border-white/20 transition-all">
+					<div class="relative p-6 sm:p-7 rounded-2xl bg-surface-container-lowest border border-outline-variant/40 flex flex-col justify-between group hover:border-outline-variant/80 transition-all shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-3">
-								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-white/50 font-semibold">04 // RECOGNITION</span>
-								<span class="w-2 h-2 rounded-full bg-amber-400"></span>
+								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">04 // RECOGNITION</span>
+								<span class="w-2 h-2 rounded-full bg-amber-500"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-white font-medium tracking-tight block">11</span>
-							<p class="font-body-sm text-[12.5px] text-white/70 mt-1.5 leading-snug">Verified Official Badges</p>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">12</span>
+							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Verified Official Badges</p>
 						</div>
-						<div class="pt-3.5 mt-4 border-t border-white/10 font-label-code text-[11px] text-amber-400 font-medium flex items-center gap-1.5">
-							<span>Core, AI, Community, Support</span>
+						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-amber-700 dark:text-amber-400 font-medium flex items-center gap-1.5">
+							<span>Core, AI, Practice, Community</span>
 						</div>
 					</div>
 
@@ -503,7 +499,7 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 		</section>
 
 		<!-- SECTION 5: AUTHORED & SUPPORTED PLUGINS (FLAGSHIP BENTO SHOWCASE) -->
-		<section class="relative px-6 md:px-12 py-16 bg-[#f8fafc] dark:bg-[#0c121e] border-b border-surface-container-high/60">
+		<section class="relative px-6 md:px-12 py-16 bg-surface-container-low/30 border-b border-outline-variant/40">
 			<div class="max-w-5xl mx-auto flex flex-col gap-10">
 				
 				<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
@@ -527,40 +523,37 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 				<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
 					
 					<!-- FLAGSHIP HERO (12 COLS): Tutor LMS -->
-					<div class="md:col-span-12 relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#090d16] via-[#10172a] to-[#1e1b4b] text-white p-8 sm:p-10 border border-white/10 shadow-xl group">
-						<!-- Ambient Glow -->
-						<div class="pointer-events-none absolute top-0 right-0 w-80 h-80 bg-emerald-500/15 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition-opacity"></div>
-						
+					<div class="md:col-span-12 relative overflow-hidden rounded-3xl bg-surface-container-lowest text-on-surface p-8 sm:p-10 border border-outline-variant/50 shadow-xs group">
 						<div class="relative z-10 flex flex-col justify-between h-full gap-6">
 							<div>
 								<div class="flex flex-wrap items-center justify-between gap-3 mb-4">
 									<div class="flex items-center gap-2">
-										<span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-label-code text-[11px] font-semibold tracking-wider uppercase">
+										<span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-500/20 font-label-code text-[11px] font-semibold tracking-wider uppercase">
 											100K+ Active Installs
 										</span>
-										<span class="px-3 py-1 rounded-full bg-primary/20 text-primary-200 border border-primary/30 font-label-code text-[11px] font-semibold tracking-wider uppercase">
+										<span class="px-3 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-label-code text-[11px] font-semibold tracking-wider uppercase">
 											#1 WordPress LMS
 										</span>
 									</div>
-									<span class="font-label-code text-[11px] text-white/60">Ollyo &amp; Themeum</span>
+									<span class="font-label-code text-[11px] text-outline">Ollyo &amp; Themeum</span>
 								</div>
 								
-								<h3 class="font-display text-2xl sm:text-3xl lg:text-4xl text-white font-normal mb-3">
+								<h3 class="font-display text-2xl sm:text-3xl lg:text-4xl text-on-surface font-normal mb-3">
 									Tutor LMS &mdash; Global eLearning Platform
 								</h3>
-								<p class="font-body-md text-[14.5px] sm:text-base text-white/80 max-w-3xl leading-relaxed font-light mb-4">
+								<p class="font-body-md text-[14.5px] sm:text-base text-on-surface-variant max-w-3xl leading-relaxed font-light mb-4">
 									A comprehensive LMS platform to create, manage, and sell online courses. Packed with frontend drag-and-drop course builders, advanced quiz engines, native eCommerce monetization, and certificate builders powering global academies and universities.
 								</p>
 							</div>
 
 							<!-- Telemetry & Direct Link Footer -->
-							<div class="pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 font-label-code text-[12px]">
-								<div class="flex items-center gap-4 text-white/70">
-									<span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Role: Tech Support Lead</span>
-									<span class="text-white/30">&bull;</span>
+							<div class="pt-5 border-t border-outline-variant/40 flex flex-wrap items-center justify-between gap-4 font-label-code text-[12px]">
+								<div class="flex items-center gap-4 text-on-surface-variant">
+									<span class="inline-flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Role: Tech Support Lead</span>
+									<span class="text-outline-variant">&bull;</span>
 									<span>100,000+ Worldwide Classrooms</span>
 								</div>
-								<a href="https://wordpress.org/plugins/tutor/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-slate-900 hover:bg-white/90 font-semibold transition-all group-hover:translate-x-0.5">
+								<a href="https://wordpress.org/plugins/tutor/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-on-surface text-surface hover:bg-primary-container hover:text-white font-semibold transition-all group-hover:translate-x-0.5">
 									<span>Inspect on WordPress.org</span>
 									<span class="material-symbols-outlined text-[15px]">north_east</span>
 								</a>

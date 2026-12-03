@@ -32,8 +32,8 @@ $m2_val  = get_theme_mod( 'stitch_metric2_val', '60+' );
 $m2_sub  = get_theme_mod( 'stitch_metric2_sub', 'Plugins Built & Supported' );
 $m3_val  = get_theme_mod( 'stitch_metric3_val', '3' );
 $m3_sub  = get_theme_mod( 'stitch_metric3_sub', 'Core Releases Credited' );
-$m4_val  = get_theme_mod( 'stitch_metric4_val', '11' );
-$m4_sub  = get_theme_mod( 'stitch_metric4_sub', 'Verified Badges' );
+$m4_val  = get_theme_mod( 'stitch_metric4_val', '12' );
+$m4_sub  = get_theme_mod( 'stitch_metric4_sub', 'Verified WP.org Badges' );
 
 // CTA Section
 $cta_eyebrow = get_theme_mod( 'stitch_cta_eyebrow', 'Get in Touch' );
@@ -157,9 +157,16 @@ $selected_work = array(
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m3_sub ); ?></div>
 					</div>
 					<div>
-						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="11"><?php echo esc_html( $m4_val ); ?></div>
+						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="12"><?php echo esc_html( $m4_val ); ?></div>
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m4_sub ); ?></div>
 					</div>
+				</div>
+				<div class="mt-6 pt-5 border-t border-outline-variant/30 flex flex-wrap items-center justify-between gap-3 font-label-code text-[11.5px] text-on-surface-variant">
+					<span>WP.org: 234 contributions in the last 12 months (72% Core &bull; 18% Community)</span>
+					<a href="<?php echo esc_url( $wporg_url ); ?>" target="_blank" rel="noopener noreferrer" class="text-on-surface hover:text-primary transition-colors inline-flex items-center gap-1">
+						<span>profiles.wordpress.org/wprashed</span>
+						<span class="material-symbols-outlined text-[14px]">north_east</span>
+					</a>
 				</div>
 			</div>
 		</section>
@@ -185,9 +192,9 @@ $selected_work = array(
 
 				<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 					<?php foreach ( $selected_work as $item ) : ?>
-						<a href="<?php echo esc_url( $item['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="group p-6 rounded-2xl bg-surface-container-low/30 hover:bg-surface-container-low/70 border border-outline-variant/40 hover:border-outline-variant/80 transition-all duration-200 flex flex-col justify-between gap-4">
+						<a href="<?php echo esc_url( $item['url'] ); ?>" target="_blank" rel="noopener noreferrer" class="group p-6 rounded-2xl bg-surface-container-low/30 hover:bg-surface-container-low/70 border border-outline-variant/40 hover:border-outline-variant/80 hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between gap-4">
 							<div>
-								<div class="flex items-center justify-between gap-2 mb-2.5">
+								<div class="flex items-center justify-between gap-2 mb-3">
 									<span class="font-mono text-[11px] text-outline"><?php echo esc_html( $item['repo'] ); ?></span>
 									<span class="material-symbols-outlined text-[15px] text-outline group-hover:text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">north_east</span>
 								</div>
@@ -198,11 +205,22 @@ $selected_work = array(
 									<?php echo esc_html( $item['desc'] ); ?>
 								</p>
 							</div>
-							<div class="font-mono text-[11px] text-on-surface-variant pt-3 border-t border-outline-variant/30">
-								<?php echo esc_html( $item['status'] ); ?>
+							<div class="pt-3 border-t border-outline-variant/30 flex items-center justify-between">
+								<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-mono text-[11px] border border-outline-variant/40">
+									<?php echo esc_html( $item['status'] ); ?>
+								</span>
+								<span class="font-mono text-[11px] text-outline group-hover:text-on-surface transition-colors">Inspect &rarr;</span>
 							</div>
 						</a>
 					<?php endforeach; ?>
+				</div>
+
+				<div class="flex flex-wrap items-center justify-between gap-3 pt-2 font-label-code text-[11.5px] text-on-surface-variant">
+					<span>Also on WordPress.org: 200+ Photos &bull; 10,000+ Strings Translated &bull; Credits Mentor &bull; WordCamp Organizer</span>
+					<a href="<?php echo esc_url( $github_url ); ?>" target="_blank" rel="noopener noreferrer" class="text-on-surface hover:text-primary transition-colors inline-flex items-center gap-1">
+						<span>github.com/wprashed</span>
+						<span class="material-symbols-outlined text-[14px]">north_east</span>
+					</a>
 				</div>
 
 			</div>
