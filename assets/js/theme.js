@@ -1311,20 +1311,60 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   initRepoFilter();
-
-  // =========================================================================
-  // Progressive Web App (PWA) Service Worker Registration
-  // =========================================================================
-  if ('serviceWorker' in navigator && window.isSecureContext && window.stitchData && window.stitchData.swUrl) {
-    window.addEventListener('load', () => {
-      let scopePath = '/';
-      try {
-        scopePath = new URL(window.stitchData.siteUrl || '/').pathname;
-      } catch (e) {}
-
-      navigator.serviceWorker
-        .register(window.stitchData.swUrl, { scope: scopePath })
-        .catch(() => {});
-    });
-  }
 });
+
+// =========================================================================
+// Progressive Web App (PWA) Service Worker & Install Prompt
+// =========================================================================
+(function () {
+  'use strict';
+
+  function registerPWA() {
+    if (!('serviceWorker' in navigator) || !window.isSecureContext || !window.stitchData || !window.stitchData.swUrl) {
+      return;
+    }
+
+    let scopePath = '/';
+    try {
+      scopePath = new URL(window.stitchData.siteUrl || '/').pathname;
+    } catch (e) {}
+
+    navigator.serviceWorker
+      .register(window.stitchData.swUrl, { scope: scopePath })
+      .catch((err) => {
+        if (window.console && console.warn) {
+          console.warn('PWA Service Worker registration skipped:', err && err.message ? err.message : err);
+        }
+      });
+  }
+
+  if (document.readyState === 'complete') {
+    registerPWA();
+  } else {
+    window.addEventListener('load', registerPWA, { once: true });
+  }
+
+  let deferredInstallPrompt = null;
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    const installBtn = document.getElementById('stitch-pwa-install-btn');
+    if (installBtn) {
+      installBtn.classList.remove('hidden');
+      installBtn.addEventListener('click', () => {
+        if (!deferredInstallPrompt) return;
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.finally(() => {
+          deferredInstallPrompt = null;
+          installBtn.classList.add('hidden');
+        });
+      }, { once: true });
+    }
+  });
+
+  window.addEventListener('appinstalled', () => {
+    deferredInstallPrompt = null;
+    const installBtn = document.getElementById('stitch-pwa-install-btn');
+    if (installBtn) installBtn.classList.add('hidden');
+  });
+})();

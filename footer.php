@@ -155,10 +155,16 @@ $rss_url       = get_feed_link();
 				<p class="tracking-wider uppercase text-center sm:text-left text-on-surface-variant leading-relaxed">
 					<?php echo esc_html( $copyright_txt ); ?> &copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( get_theme_mod( 'stitch_brand_name', 'Rashed Hossain' ) ); ?>.
 				</p>
-				<button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors cursor-pointer py-1 font-semibold uppercase tracking-wider group" title="Scroll back to top">
-					<span>Back to Top</span>
-					<span class="material-symbols-outlined text-[15px] group-hover:-translate-y-0.5 transition-transform">arrow_upward</span>
-				</button>
+				<div class="flex items-center gap-4">
+					<button type="button" id="stitch-pwa-install-btn" class="hidden inline-flex items-center gap-1.5 text-primary hover:text-primary-container transition-colors cursor-pointer py-1 font-semibold uppercase tracking-wider" title="Install App">
+						<span class="material-symbols-outlined text-[15px]">install_mobile</span>
+						<span>Install App</span>
+					</button>
+					<button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors cursor-pointer py-1 font-semibold uppercase tracking-wider group" title="Scroll back to top">
+						<span>Back to Top</span>
+						<span class="material-symbols-outlined text-[15px] group-hover:-translate-y-0.5 transition-transform">arrow_upward</span>
+					</button>
+				</div>
 			</div>
 
 		</div>

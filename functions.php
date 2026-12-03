@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STITCH_VERSION', '1.1.3' );
+define( 'STITCH_VERSION', '1.1.4' );
 
 /**
  * Theme Setup
@@ -171,7 +171,7 @@ function stitch_enqueue_scripts() {
 			'contactNonce'  => wp_create_nonce( 'stitch_contact_nonce' ),
 			'themeUri'      => get_template_directory_uri(),
 			'siteUrl'       => home_url( '/' ),
-			'swUrl'         => home_url( '/sw.js' ),
+			'swUrl'         => add_query_arg( 'stitch_pwa', 'sw', home_url( '/' ) ),
 			'contactEmail'  => get_theme_mod( 'stitch_contact_email', 'wprashed@icloud.com' ),
 			'shaderEnabled' => get_theme_mod( 'stitch_ambient_shader', true ),
 		)
@@ -2300,6 +2300,7 @@ function stitch_pwa_serve_endpoints() {
 		$icon_base  = get_template_directory_uri() . '/assets/pwa/';
 
 		$manifest = array(
+			'id'               => home_url( '/' ),
 			'name'             => $site_name,
 			'short_name'       => $brand_name,
 			'description'      => $site_desc,
