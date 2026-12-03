@@ -1311,4 +1311,20 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   initRepoFilter();
+
+  // =========================================================================
+  // Progressive Web App (PWA) Service Worker Registration
+  // =========================================================================
+  if ('serviceWorker' in navigator && window.isSecureContext && window.stitchData && window.stitchData.swUrl) {
+    window.addEventListener('load', () => {
+      let scopePath = '/';
+      try {
+        scopePath = new URL(window.stitchData.siteUrl || '/').pathname;
+      } catch (e) {}
+
+      navigator.serviceWorker
+        .register(window.stitchData.swUrl, { scope: scopePath })
+        .catch(() => {});
+    });
+  }
 });

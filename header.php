@@ -53,6 +53,13 @@ $is_contact = is_page( 'contact' );
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="preload" href="https://fonts.gstatic.com/s/josefinsans/v34/Qw3EZQNVED7rKGKxtqIqX5EUCEx6XHgOiJM6.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="manifest" href="<?php echo esc_url( home_url( '/manifest.webmanifest' ) ); ?>">
+	<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+	<meta name="theme-color" content="#090d16" media="(prefers-color-scheme: dark)">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="default">
+	<meta name="apple-mobile-web-app-title" content="<?php echo esc_attr( get_theme_mod( 'stitch_brand_name', 'Rashed' ) ); ?>">
+	<link rel="apple-touch-icon" href="<?php echo esc_url( get_template_directory_uri() . '/assets/pwa/apple-touch-icon.png' ); ?>">
 	<?php if ( function_exists( 'stitch_has_math_content' ) && stitch_has_math_content() ) : ?>
 		<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 	<?php endif; ?>
