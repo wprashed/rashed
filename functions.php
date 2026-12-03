@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STITCH_VERSION', '1.1.4' );
+define( 'STITCH_VERSION', '1.1.5' );
 
 /**
  * Theme Setup

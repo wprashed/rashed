@@ -91,7 +91,7 @@ $selected_work = array(
 						<span><?php echo esc_html( $hero_eyebrow ); ?></span>
 					</div>
 
-					<h1 class="font-display text-[38px] sm:text-[48px] lg:text-[54px] text-on-surface leading-[1.08] tracking-[-0.03em] font-normal">
+					<h1 class="font-display text-[30px] sm:text-[36px] lg:text-[42px] text-on-surface leading-[1.14] tracking-[-0.025em] font-normal">
 						<?php echo wp_kses_post( $hero_title ); ?>
 					</h1>
 
