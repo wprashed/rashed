@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STITCH_VERSION', '1.1.5' );
+define( 'STITCH_VERSION', '1.1.6' );
 
 /**
  * Theme Setup
@@ -1526,11 +1526,11 @@ function stitch_customize_register( $wp_customize ) {
 	// Metric 4: Community Recognition
 	$wp_customize->add_setting( 'stitch_metric4_title', array( 'default' => 'COMMUNITY RECOGNITION', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric4_title', array( 'label' => __( 'Metric 4 Category', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
-	$wp_customize->add_setting( 'stitch_metric4_val', array( 'default' => '12', 'sanitize_callback' => 'sanitize_text_field' ) );
+	$wp_customize->add_setting( 'stitch_metric4_val', array( 'default' => '13', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric4_val', array( 'label' => __( 'Metric 4 Number / Value', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
 	$wp_customize->add_setting( 'stitch_metric4_sub', array( 'default' => 'Official .org Badges', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric4_sub', array( 'label' => __( 'Metric 4 Title', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
-	$wp_customize->add_setting( 'stitch_metric4_desc', array( 'default' => 'Core AI, Meta, Credits Mentor, Org, PTE', 'sanitize_callback' => 'sanitize_text_field' ) );
+	$wp_customize->add_setting( 'stitch_metric4_desc', array( 'default' => 'Core AI, Events Code, Meta, Credits Mentor, Org, PTE', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric4_desc', array( 'label' => __( 'Metric 4 Description', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
 
 	// =========================================================================

@@ -32,7 +32,7 @@ $m2_val  = get_theme_mod( 'stitch_metric2_val', '60+' );
 $m2_sub  = get_theme_mod( 'stitch_metric2_sub', 'Plugins Built & Supported' );
 $m3_val  = get_theme_mod( 'stitch_metric3_val', '3' );
 $m3_sub  = get_theme_mod( 'stitch_metric3_sub', 'Core Releases Credited' );
-$m4_val  = get_theme_mod( 'stitch_metric4_val', '12' );
+$m4_val  = get_theme_mod( 'stitch_metric4_val', '13' );
 $m4_sub  = get_theme_mod( 'stitch_metric4_sub', 'Verified WP.org Badges' );
 
 // CTA Section
@@ -157,12 +157,12 @@ $selected_work = array(
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m3_sub ); ?></div>
 					</div>
 					<div>
-						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="12"><?php echo esc_html( $m4_val ); ?></div>
+						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="13"><?php echo esc_html( $m4_val ); ?></div>
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m4_sub ); ?></div>
 					</div>
 				</div>
 				<div class="mt-6 pt-5 border-t border-outline-variant/30 flex flex-wrap items-center justify-between gap-3 font-label-code text-[11.5px] text-on-surface-variant">
-					<span>WP.org: 234 contributions in the last 12 months (72% Core &bull; 18% Community)</span>
+					<span>WP.org: 234 contributions in the last 12 months (72% Core &bull; 18% Community &bull; 9% Meta)</span>
 					<a href="<?php echo esc_url( $wporg_url ); ?>" target="_blank" rel="noopener noreferrer" class="text-on-surface hover:text-primary transition-colors inline-flex items-center gap-1">
 						<span>profiles.wordpress.org/wprashed</span>
 						<span class="material-symbols-outlined text-[14px]">north_east</span>
@@ -216,7 +216,7 @@ $selected_work = array(
 				</div>
 
 				<div class="flex flex-wrap items-center justify-between gap-3 pt-2 font-label-code text-[11.5px] text-on-surface-variant">
-					<span>Also on WordPress.org: 200+ Photos &bull; 10,000+ Strings Translated &bull; Credits Mentor &bull; WordCamp Organizer</span>
+					<span>Also on WordPress.org: 200+ Photos &bull; 10,000+ Strings Translated &bull; Events Code &bull; Credits Mentor &bull; WordCamp Organizer</span>
 					<a href="<?php echo esc_url( $github_url ); ?>" target="_blank" rel="noopener noreferrer" class="text-on-surface hover:text-primary transition-colors inline-flex items-center gap-1">
 						<span>github.com/wprashed</span>
 						<span class="material-symbols-outlined text-[14px]">north_east</span>

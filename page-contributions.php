@@ -116,11 +116,11 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">04 // RECOGNITION</span>
 								<span class="w-2 h-2 rounded-full bg-amber-500"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">12</span>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">13</span>
 							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Verified Official Badges</p>
 						</div>
 						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-amber-700 dark:text-amber-400 font-medium flex items-center gap-1.5">
-							<span>Core, AI, Practice, Community</span>
+							<span>Core, AI, Events, Practice, Community</span>
 						</div>
 					</div>
 

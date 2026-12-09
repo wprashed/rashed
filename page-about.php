@@ -486,7 +486,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 						</div>
 						<div class="flex items-center gap-2">
 							<span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-label-code text-[11px] font-semibold border border-emerald-500/20">
-								12 Official Badges
+								13 Official Badges
 							</span>
 							<span class="text-outline-variant hidden sm:inline">&bull;</span>
 							<span class="font-label-code text-[11px] text-on-surface-variant hidden sm:inline">
@@ -519,6 +519,11 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 							<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#7b2cbf]/40 bg-[#7b2cbf]/10 text-[#7b2cbf] dark:text-[#c084fc] font-label-code text-[11.5px] font-medium">
 								<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M12 7l1 2 2 1-2 1-1 2-1-2-2-1 2-1z" fill="currentColor"></path></svg>
 								<span>Core AI ('26)</span>
+							</span>
+							<!-- Events Code -->
+							<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#2563eb]/40 bg-[#2563eb]/10 text-[#2563eb] dark:text-[#60a5fa] font-label-code text-[11.5px] font-medium">
+								<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+								<span>Events Code ('26)</span>
 							</span>
 							<!-- Meta -->
 							<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#50575e]/40 bg-[#50575e]/10 text-[#50575e] dark:text-[#94a3b8] font-label-code text-[11.5px] font-medium">
@@ -855,7 +860,7 @@ $pexels_url    = get_theme_mod( 'stitch_pexels_url', 'https://www.pexels.com/@ra
 					<a href="<?php echo esc_url( $contrib_url ); ?>" class="p-8 sm:p-9 rounded-3xl bg-surface-container-lowest border border-outline-variant/50 hover:border-outline-variant/90 transition-all flex flex-col justify-between group shadow-xs">
 						<div>
 							<div class="flex items-center justify-between mb-4">
-								<span class="font-label-code text-[11px] px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold border border-emerald-500/20">12 BADGES &bull; 3 RELEASES</span>
+								<span class="font-label-code text-[11px] px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold border border-emerald-500/20">13 BADGES &bull; 3 RELEASES</span>
 								<span class="material-symbols-outlined text-[20px] text-outline group-hover:text-primary-container group-hover:translate-x-1 transition-all">arrow_forward</span>
 							</div>
 							<h3 class="font-display text-2xl sm:text-3xl text-on-surface font-medium group-hover:text-primary-container transition-colors mb-2.5">

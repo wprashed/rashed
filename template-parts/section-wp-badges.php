@@ -2,7 +2,7 @@
 /**
  * Template Part: WordPress.org Contribution Badges Section
  *
- * Displays the 12 verified WordPress.org community badges earned by Rashed Hossain (@wprashed),
+ * Displays the 13 verified WordPress.org community badges earned by Rashed Hossain (@wprashed),
  * featuring the exact authentic WordPress.org badge icons, colors, and year stamps.
  *
  * @package StitchAnimated
@@ -41,6 +41,18 @@ $wp_badges = array(
 		'description' => 'Contributing patches, bug fixes, and performance improvements to WordPress Core.',
 		// Code brackets <>
 		'icon_svg'    => '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>',
+	),
+	array(
+		'id'          => 'events-code',
+		'title'       => 'Events Code Contributor',
+		'team'        => 'Code & Events',
+		'year'        => "'26",
+		'color'       => '#2563eb',
+		'border_tw'   => 'border-[#2563eb]/70 dark:border-[#60a5fa]/70',
+		'text_tw'     => 'text-[#2563eb] dark:text-[#60a5fa]',
+		'bg_tw'       => 'bg-[#2563eb]/10 dark:bg-[#60a5fa]/15',
+		'description' => 'Contributing code and technical improvements to official WordPress Events platforms.',
+		'icon_svg'    => '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line><path d="M9 15l2 2 4-4"></path></svg>',
 	),
 	array(
 		'id'          => 'meta',
@@ -188,7 +200,7 @@ $wp_badges = array(
 					WordPress.org Contribution Badges
 				</h2>
 				<p class="font-body-sm text-[13.5px] text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
-					12 official community badges awarded to Rashed Hossain across WordPress Core, AI, Practice, Polyglots, Community, Support, and Media.
+					13 official community badges awarded to Rashed Hossain across WordPress Core, AI, Events, Practice, Polyglots, Community, Support, and Media.
 				</p>
 			</div>
 
