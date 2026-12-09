@@ -30,7 +30,7 @@ $m1_val  = get_theme_mod( 'stitch_metric1_val', 'Millions' );
 $m1_sub  = get_theme_mod( 'stitch_metric1_sub', 'Websites Powered' );
 $m2_val  = get_theme_mod( 'stitch_metric2_val', '60+' );
 $m2_sub  = get_theme_mod( 'stitch_metric2_sub', 'Plugins Built & Supported' );
-$m3_val  = get_theme_mod( 'stitch_metric3_val', '3' );
+$m3_val  = get_theme_mod( 'stitch_metric3_val', '4' );
 $m3_sub  = get_theme_mod( 'stitch_metric3_sub', 'Core Releases Credited' );
 $m4_val  = get_theme_mod( 'stitch_metric4_val', '13' );
 $m4_sub  = get_theme_mod( 'stitch_metric4_sub', 'Verified WP.org Badges' );
@@ -44,7 +44,7 @@ $selected_work = array(
 	array(
 		'repo'   => 'WordPress/wordpress-develop',
 		'title'  => 'WordPress Core',
-		'desc'   => 'Upstream patches for block editor components, media routing, and platform stability across 6.9, 7.0 & 7.1.',
+		'desc'   => 'Upstream patches for block editor components, media routing, and platform stability across 6.9, 7.0, 7.1 & 7.2.',
 		'status' => '30+ PRs Merged',
 		'url'    => 'https://github.com/WordPress/wordpress-develop/pulls?q=author%3Awprashed',
 	),
@@ -153,7 +153,7 @@ $selected_work = array(
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m2_sub ); ?></div>
 					</div>
 					<div>
-						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="3"><?php echo esc_html( $m3_val ); ?></div>
+						<div class="font-display text-3xl sm:text-4xl text-on-surface font-normal tracking-tight" data-counter-target="4"><?php echo esc_html( $m3_val ); ?></div>
 						<div class="font-label-code text-[11.5px] text-on-surface-variant mt-1"><?php echo esc_html( $m3_sub ); ?></div>
 					</div>
 					<div>

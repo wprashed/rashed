@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STITCH_VERSION', '1.1.6' );
+define( 'STITCH_VERSION', '1.1.7' );
 
 /**
  * Theme Setup
@@ -1516,11 +1516,11 @@ function stitch_customize_register( $wp_customize ) {
 	// Metric 3: Core Releases
 	$wp_customize->add_setting( 'stitch_metric3_title', array( 'default' => 'CORE CONTRIBUTIONS', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric3_title', array( 'label' => __( 'Metric 3 Category', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
-	$wp_customize->add_setting( 'stitch_metric3_val', array( 'default' => '3', 'sanitize_callback' => 'sanitize_text_field' ) );
+	$wp_customize->add_setting( 'stitch_metric3_val', array( 'default' => '4', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric3_val', array( 'label' => __( 'Metric 3 Number / Value', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
 	$wp_customize->add_setting( 'stitch_metric3_sub', array( 'default' => 'Major WordPress Releases', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric3_sub', array( 'label' => __( 'Metric 3 Title', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
-	$wp_customize->add_setting( 'stitch_metric3_desc', array( 'default' => 'Credited: WordPress 6.9, 7.0 & 7.1', 'sanitize_callback' => 'sanitize_text_field' ) );
+	$wp_customize->add_setting( 'stitch_metric3_desc', array( 'default' => 'Credited: WordPress 6.9, 7.0, 7.1 & 7.2', 'sanitize_callback' => 'sanitize_text_field' ) );
 	$wp_customize->add_control( 'stitch_metric3_desc', array( 'label' => __( 'Metric 3 Description', 'stitch-animated' ), 'section' => 'stitch_metrics_section', 'type' => 'text' ) );
 
 	// Metric 4: Community Recognition

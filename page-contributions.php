@@ -41,7 +41,7 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 
 				<!-- Subtitle -->
 				<p class="font-body-md text-base sm:text-lg text-on-surface-variant max-w-3xl leading-relaxed">
-					From WordPress Core (credited in 6.9, 7.0 &amp; 7.1), WooCommerce, and Jetpack patches to Three.js, Vue.js, WP-CLI config tooling, and organizing national WordCamps across South Asia.
+					From WordPress Core (credited in 6.9, 7.0, 7.1 &amp; 7.2), WooCommerce, and Jetpack patches to Three.js, Vue.js, WP-CLI config tooling, and organizing national WordCamps across South Asia.
 				</p>
 
 				<!-- High-Contrast Actions Strip -->
@@ -101,11 +101,11 @@ $contact_url  = $page_contact ? get_permalink( $page_contact ) : home_url( '/con
 								<span class="font-label-code text-[10.5px] uppercase tracking-widest text-outline font-semibold">03 // CORE RELEASES</span>
 								<span class="w-2 h-2 rounded-full bg-purple-500"></span>
 							</div>
-							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">3</span>
+							<span class="font-display text-3xl sm:text-4xl text-on-surface font-medium tracking-tight block">4</span>
 							<p class="font-body-sm text-[12.5px] text-on-surface-variant mt-1.5 leading-snug">Core Releases Credited</p>
 						</div>
 						<div class="pt-3.5 mt-4 border-t border-outline-variant/30 font-label-code text-[11px] text-purple-600 dark:text-purple-400 font-medium flex items-center gap-1.5">
-							<span>WordPress 6.9, 7.0 &amp; 7.1</span>
+							<span>WordPress 6.9, 7.0, 7.1 &amp; 7.2</span>
 						</div>
 					</div>
 
